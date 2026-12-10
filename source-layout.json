@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "package_modules": [
+    "__init__.py",
+    "api.py",
+    "capabilities.py",
+    "cli.py",
+    "config.py",
+    "local_opencode.py",
+    "npc_dialogue.py",
+    "opencode_config.py",
+    "raw_opencode.py",
+    "raw_session.py",
+    "session_broker.py",
+    "sessions.py"
+  ],
+  "package_resources": [
+    "session_policy.mjs"
+  ],
+  "test_modules": [
+    "test_api.py",
+    "test_local_opencode.py",
+    "test_sessions.py"
+  ],
+  "repository_files": [
+    ".gitignore",
+    ".github/workflows/source-boundaries.yml",
+    "AGENTS.md",
+    "README.md",
+    "pyproject.toml",
+    "scripts/check_source_truth.py",
+    "source-layout.json",
+    "LICENSE"
+  ]
+}
